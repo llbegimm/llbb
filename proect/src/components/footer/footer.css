@@ -1,0 +1,47 @@
+.footer {
+    max-width: 1500px;
+    height: 800px;
+    margin: auto;
+    background-image: url(../../assets/image.png);
+}
+
+.blok {
+    width: 380px;
+    height: 300px;
+    background-color: aliceblue;
+    margin-left: 150px;
+    position: relative;
+    top: 60px;
+    line-height: 45px;
+}
+
+.blok h1 {
+    color: #757AA5;
+    padding-left: 50px;
+    padding-top: 55px;
+    font-weight: 100;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 55px;
+}
+
+.ikonki {
+    margin-top: 10px;
+    margin-left: 50px;
+}
+
+.ikonki img {
+    width: 20px;
+    display: inline-block;
+    margin-left: 15px;
+}
+
+.blok p {
+    color: #757AA5;
+    padding-left: 50px;
+    padding-top: 20px;
+}
+
+.blok h6 {
+    color: #757AA5;
+    padding-left: 50px;
+}

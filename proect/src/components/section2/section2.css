@@ -1,0 +1,96 @@
+.women{
+    max-width: 1600px;
+    margin: auto;
+    height: 800px;
+    background-color: #EDECF6;
+    display: flex;
+    position: relative;
+
+}
+
+.wum{
+    width: 700px;
+    height: 500px;
+    margin-top: 1000px;
+}
+
+.women1 {
+    display: flex;
+    align-items: center;
+}
+
+.gul{
+    width: 500px;
+    height: 900px;
+    position: relative;
+    z-index: 20;
+}
+
+
+.tex {
+    font-size: 70px;
+    font-weight: 100;
+    color: #515076;
+}
+
+.pro {
+    color: #888794;
+    line-height: 25px;
+    /* position: relative; */
+}
+
+.diamaint {
+    position: absolute;
+    bottom: 700px;
+    font-size: 220px;
+    font-weight: 100;
+    left: 320px;
+    color: #D6D4E7;
+}
+
+.golub {
+    position: absolute;
+    top: 500px;
+}
+
+/* .tuman{ */
+    /* width: 50px; */
+    /* height: 50px; */
+
+/* } */
+
+/* .d-block {
+  width: 100%;
+  padding: 60px 20px;
+  background: #f5f5f5;
+  font-family: "Inter", sans-serif;
+}
+
+.d-title {
+  font-size: 90px;
+  font-weight: 300;
+  color: #d0d0d0;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.d-row {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+}
+
+.d-img-wrap {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.d-img {
+  width: 100%;
+  height: 100;
+} */
